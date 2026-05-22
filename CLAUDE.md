@@ -16,13 +16,21 @@ python main.py "打开首页，截图，告诉我标题"
 python main.py --task-file tasks/luban_login.yaml --headed
 
 # 跑所有 E2E 用例
-pytest tests/test_e2e_cases.py -v
+python -m pytest tests/test_e2e_cases.py -v
 
 # 跑单个用例（用 YAML 文件名做 id）
-pytest tests/test_e2e_cases.py::test_e2e_case[luban_login] -v -s
+python -m pytest tests/test_e2e_cases.py::test_e2e_case[luban_login.yaml] -v -s
+
+# 限量或筛选 E2E 用例
+python -m pytest tests/test_e2e_cases.py --case-limit 1 -v
+python -m pytest tests/test_e2e_cases.py --case-dir test_cases/api_discovered --case-start-from 055_ --case-limit 5 -v
+
+# 批量运行 API 发现用例（复用一个浏览器）；--list 只列用例不启动浏览器
+python run_api_cases.py --list --limit 10
+python run_api_cases.py --start-from 055_ --limit 5 --stop-on-fail
 
 # 逻辑层单元测试（不需要浏览器和 API key）
-python tests/test_logic.py
+python -m pytest tests/test_logic.py -v
 
 # 浏览器冒烟测试（真实 Chromium + 本地 HTML，不需要 API key）
 python tests/test_browser_smoke.py
@@ -32,7 +40,7 @@ pip install -r requirements.txt
 python -m playwright install chromium
 ```
 
-`.env` 中必须配置 `OPENAI_API_KEY`、`OPENAI_BASE_URL`、`OPENAI_MODEL`，以及用例相关的环境变量如 `LUBAN_USERNAME`/`LUBAN_PASSWORD`。
+真正调用 LLM 执行 agent 时必须配置 `OPENAI_API_KEY`、`OPENAI_BASE_URL`、`OPENAI_MODEL`。用例相关环境变量如 `LUBAN_USERNAME`/`LUBAN_PASSWORD` 也放在 `.env`。
 
 ## 架构
 
@@ -58,7 +66,7 @@ agent 主循环（`agent/runner.py`）是无状态的 function-calling 循环：
 
 - `tests/test_logic.py` — 纯逻辑单测：配置加载、变量展开、工具 schema、按键标准化。不需要浏览器或 API。
 - `tests/test_browser_smoke.py` — 独立脚本，启动 Chromium 加载本地 HTML，验证 observe/click/input/select/scroll/navigate/screenshot/tracer。
-- `tests/test_e2e_cases.py` — pytest 参数化扫 `test_cases/*.yaml`，每个 YAML 跑完整 agent 循环并校验 `assertions`。没有 assertions 的用例会 skip。缺少 `OPENAI_API_KEY`、`OPENAI_BASE_URL` 或 `OPENAI_MODEL` 时整个文件 skip。
+- `tests/test_e2e_cases.py` — pytest 参数化递归扫 `test_cases/` 下的 YAML/YML，支持 `--case-dir`、`--case-pattern`、`--case-start-from`、`--case-limit`。缺少 `OPENAI_API_KEY`、`OPENAI_BASE_URL` 或 `OPENAI_MODEL` 时所选用例 skip；没有 `assertions` 的用例只依赖 agent 运行状态。
 - `test_cases/_defaults.yaml` — 同目录下所有 YAML 的公共基准配置（URL、域名、storage_state 路径、变量）。
 
 ## YAML 用例格式

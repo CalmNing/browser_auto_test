@@ -30,12 +30,12 @@ python main.py --task-file tasks/luban_login.yaml --headed
 运行测试：
 
 ```bash
-pytest tests/test_logic.py -v
+python -m pytest tests/test_logic.py -v
 python tests/test_browser_smoke.py
-pytest tests/test_e2e_cases.py -v
+python -m pytest tests/test_e2e_cases.py -v
 ```
 
-`test_logic.py` 不依赖真实浏览器或 API。`test_browser_smoke.py` 会启动 Chromium 并加载本地 HTML。`test_e2e_cases.py` 扫描 `test_cases/*.yaml`，需要设置 `OPENAI_API_KEY`、`OPENAI_BASE_URL` 和 `OPENAI_MODEL`。
+`test_logic.py` 不依赖真实浏览器或 API。`test_browser_smoke.py` 会启动 Chromium 并加载本地 HTML。`test_e2e_cases.py` 扫描 `test_cases/` 下的 YAML/YML，需要设置 `OPENAI_API_KEY`、`OPENAI_BASE_URL` 和 `OPENAI_MODEL`。
 
 ## 编码风格与命名约定
 

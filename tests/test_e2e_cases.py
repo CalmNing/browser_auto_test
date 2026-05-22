@@ -35,14 +35,6 @@ def _case_files(
     return files
 
 
-def pytest_addoption(parser: pytest.Parser) -> None:
-    group = parser.getgroup("browser-auto-test")
-    group.addoption("--case-dir", default=str(CASE_DIR), help="YAML case directory to scan recursively.")
-    group.addoption("--case-pattern", default="*.y*", help="Filename glob, e.g. '055_*.yaml'.")
-    group.addoption("--case-start-from", default="", help="Skip case files before this filename.")
-    group.addoption("--case-limit", type=int, default=0, help="Run at most N cases. 0 means no limit.")
-
-
 def pytest_generate_tests(metafunc: pytest.Metafunc) -> None:
     if "case_path" not in metafunc.fixturenames:
         return

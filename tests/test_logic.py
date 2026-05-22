@@ -18,6 +18,7 @@ os.environ.setdefault("LUBAN_PASSWORD", "An@123456")
 import pytest  # noqa: E402
 
 from agent.config import load_config, _render_task, _merge_variables  # noqa: E402
+from agent.runner import _require_llm_config  # noqa: E402
 from agent.tools import tool_schema, normalize_key, _preserve_current_query_for_hash_route  # noqa: E402
 from agent.observe import _OBSERVE_JS  # noqa: E402
 from agent.discovery import DiscoveredPage, make_task_yaml, slugify_label, _public_task_url  # noqa: E402
@@ -152,6 +153,8 @@ def test_llm_config_allows_missing_openai_env_until_run(monkeypatch, missing: st
         "OPENAI_MODEL": "llm_model",
     }
     assert getattr(cfg, field_by_env[missing]) is None
+    with pytest.raises(RuntimeError, match=missing):
+        _require_llm_config(cfg)
     print(f"[OK] missing {missing} is allowed during config load")
 
 

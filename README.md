@@ -8,7 +8,7 @@ Playwright + OpenAI 兼容 function-calling 浏览器 agent。可以单跑任务
 - **原生点击降级**：normal → scroll_into_view → force → bbox 坐标，对自定义下拉/popper 友好
 - **登录态持久化**：`storage_state` 复用 cookie
 - **YAML/JSON 任务配置 + 断言**：每个用例自带 assertions，跑完自动判 PASS/FAIL
-- **pytest 集成**：扫 `test_cases/*.yaml`，每个 YAML 一个测试用例
+- **pytest 集成**：递归扫描 `test_cases/`，每个 YAML 一个测试用例，支持按目录/文件名/数量筛选
 - **调试追踪**：每步截图 + actions.jsonl + 失败时 HTML 快照
 - **健壮性**：API 退避重试、工具错误回传、循环检测/熔断、上下文裁剪
 
@@ -28,7 +28,7 @@ test_cases/       # 自动化测试用例（带 assertions）
 tests/
   test_logic.py        # 不依赖浏览器的逻辑测试
   test_browser_smoke.py # 启动 Chromium 的冒烟
-  test_e2e_cases.py    # pytest 参数化跑 test_cases/*.yaml
+  test_e2e_cases.py    # pytest 参数化跑 test_cases/
 main.py           # 单次运行入口
 ```
 
@@ -113,20 +113,39 @@ assertions:
 
 ```bash
 # 跑所有用例
-pytest tests/test_e2e_cases.py -v
+python -m pytest tests/test_e2e_cases.py -v
 
 # 跑单个用例（用 YAML 文件名做 id）
-pytest tests/test_e2e_cases.py::test_e2e_case[luban_login] -v
+python -m pytest tests/test_e2e_cases.py::test_e2e_case[luban_login.yaml] -v
+
+# 只跑前 1 个用例，适合冒烟
+python -m pytest tests/test_e2e_cases.py --case-limit 1 -v
+
+# 按目录、文件名和起始文件筛选
+python -m pytest tests/test_e2e_cases.py --case-dir test_cases/api_discovered --case-pattern "055_*.yaml" -v
+python -m pytest tests/test_e2e_cases.py --case-dir test_cases/api_discovered --case-start-from 055_ --case-limit 5 -v
 
 # 看实时日志
-pytest tests/test_e2e_cases.py -v -s
+python -m pytest tests/test_e2e_cases.py -v -s
+```
+
+### 批量运行生成用例（复用一个浏览器）
+
+`run_api_cases.py` 适合跑 `test_cases/api_discovered/` 下的大批量用例，会复用同一个浏览器 session：
+
+```bash
+# 只列出将要执行的用例，不启动浏览器
+python run_api_cases.py --list --limit 10
+
+# 从某个文件名开始跑 5 个，失败即停
+python run_api_cases.py --start-from 055_ --limit 5 --stop-on-fail
 ```
 
 pytest 自动：
 
-- 扫 `test_cases/*.yaml`
+- 递归扫描 `test_cases/` 下的 YAML/YML
 - 每个 YAML 一个测试，缺 `OPENAI_API_KEY`、`OPENAI_BASE_URL` 或 `OPENAI_MODEL` 整体 skip
-- 缺 `assertions` 单条 skip（防止误用）
+- 没有 `assertions` 的用例只依赖 agent 运行状态，不做后置断言
 - 失败时把 status / summary / trace 路径 / 每条 failed_assertion 全部打出来
 
 ### 排错路径
@@ -160,7 +179,7 @@ OPENAI_API_KEY=$OPENAI_API_KEY \
 OPENAI_BASE_URL=$OPENAI_BASE_URL \
 OPENAI_MODEL=$OPENAI_MODEL \
 LUBAN_USERNAME=$LUBAN_USERNAME LUBAN_PASSWORD=$LUBAN_PASSWORD \
-pytest tests/test_e2e_cases.py --junitxml=report.xml -v
+python -m pytest tests/test_e2e_cases.py --junitxml=report.xml -v
 ```
 
 失败时把 `traces/` 当 artifact 上传，按用例名查截图就行。
