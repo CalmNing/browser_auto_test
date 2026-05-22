@@ -1,0 +1,9 @@
+task: |
+  进入项目管理 / 物联管理 / 控制中心 / 告警处理页面，地址是 http://192.168.13.178:8182/#/home/builder/iot-web/main/controlCenter/alertHandling。
+  这是可能触发业务录入、设备控制、告警处理或台账状态变更的高风险页面，只做安全观察和查询验证。
+  可以观察主要按钮、筛选项、下拉框和列表/表格内容；可以执行不会改变数据的查询、重置或展开查看。
+  禁止点击新增、编辑、保存、提交、确认、删除、处理告警、设备控制、导入、导出等会改变业务数据、现场设备或流程状态的按钮。
+  如果页面存在详情入口，只能在确认不会触发状态变更时打开查看；无法确认时跳过并在总结说明。
+assertions:
+  - type: url_contains
+    value: "/home/builder/iot-web/main/controlCenter/alertHandling"

@@ -1,0 +1,17 @@
+# 公共配置在 _defaults.yaml；本文件只写差异 + 用例内容。
+
+variables:
+  # 以 { 开头的字符串需要加引号，否则被当成 YAML flow mapping
+  roster_url: "{base_url}/#/home/builder/labor-web/main/rosterManage"
+
+task: |
+  用账号 {username} / 密码 {password} 登录鲁班测试环境。
+  登录后会弹出"切换企业"对话框，从下拉里选用户为安宁（anning）的那条企业，并确认。
+  然后进入花名册管理页面（如果界面里不好找，直接打开 {roster_url}）。
+  到达后确认页面里看到了"花名册"相关内容，把当前 URL 和页面标题作为总结返回。
+
+assertions:
+  - URL 包含 rosterManage
+  - 标题包含 鲁班
+  - 页面包含 花名册
+  - 看到 花名册

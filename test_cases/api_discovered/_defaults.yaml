@@ -1,0 +1,14 @@
+url: http://192.168.13.178:8182
+allow_domains:
+  - 192.168.13.178
+
+max_steps: 60
+headed: false
+navigation_timeout_ms: 90000
+storage_state: state/luban.json
+trace_dir: traces
+
+variables:
+  base_url: http://192.168.13.178:8182
+  username: ${LUBAN_USERNAME}
+  password: ${LUBAN_PASSWORD}

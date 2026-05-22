@@ -1,0 +1,5 @@
+task: |
+  进入人员信息页面，地址是 https://lubantest.sg.luban.cn/#/home/builder/basic-data-web/configuration/personaInfo。
+  点击作业人员tab页签。
+  确认页面上能看到新增、导入、导出全部相关按钮。
+  不要进入新增人员表单，不要填写或保存人员信息。

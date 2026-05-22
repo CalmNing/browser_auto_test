@@ -1,0 +1,18 @@
+# 公共配置：所有 test_cases/*.yaml 自动继承。
+# 任何字段都支持 ${ENV} 形式读环境变量。
+
+url: https://lubantest.sg.luban.cn
+allow_domains:
+  - lubantest.sg.luban.cn
+
+max_steps: 30
+headed: false
+navigation_timeout_ms: 90000
+
+storage_state: state/luban.json
+trace_dir: traces
+
+variables:
+  base_url: https://lubantest.sg.luban.cn
+  username: ${LUBAN_USERNAME}
+  password: ${LUBAN_PASSWORD}

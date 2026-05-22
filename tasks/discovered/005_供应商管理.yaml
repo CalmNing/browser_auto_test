@@ -1,0 +1,5 @@
+task: |
+  进入供应商管理页面，地址是 https://lubantest.sg.luban.cn/#/home/center/builder/supplierManagement。
+  确认页面加载完成，并观察页面上的主要操作按钮、筛选项和列表/表格内容。
+  如果页面出现下拉框，选择一个有效选项完成验证。
+  不要新增、修改、删除、提交、保存或导入导出业务数据。

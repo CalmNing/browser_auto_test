@@ -1,0 +1,3835 @@
+{
+  "cases": [
+    {
+      "file": "001_工作台-工作台.yaml",
+      "module": "工作台",
+      "module_code": "workbench",
+      "menu": "工作台",
+      "menu_path": [
+        "工作台"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/workbench/index",
+      "menu_id": "1871136662217416704",
+      "sys_module_code": "workbench"
+    },
+    {
+      "file": "002_项目管理-视频管理-基础设置-人脸库.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "人脸库",
+      "menu_path": [
+        "视频管理",
+        "基础设置",
+        "人脸库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-video-web/main/faceLibrary",
+      "menu_id": "1871137272476067136",
+      "sys_module_code": "project_video"
+    },
+    {
+      "file": "003_项目管理-综合管理-党务信息录入.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "党务信息录入",
+      "menu_path": [
+        "综合管理",
+        "党务信息录入"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/general-web/main/party",
+      "menu_id": "2038443124904165415",
+      "sys_module_code": "project_video"
+    },
+    {
+      "file": "004_项目管理-物联管理-控制中心-喷淋控制.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "喷淋控制",
+      "menu_path": [
+        "物联管理",
+        "控制中心",
+        "喷淋控制"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/controlCenter/sprayControl",
+      "menu_id": "2009516845949779970",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "005_项目管理-物联管理-数据中心-塔机监测.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "塔机监测",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "塔机监测"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/towerCraneMonitor",
+      "menu_id": "1988063654689562626",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "006_项目管理-生产力管理-业务建模-快速建模.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "快速建模",
+      "menu_path": [
+        "生产力管理",
+        "业务建模",
+        "快速建模"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/pm-web/main/fastModel",
+      "menu_id": "1871137272478080003",
+      "sys_module_code": "project_pm"
+    },
+    {
+      "file": "007_项目管理-物料验收-数据看板-材料分析.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "材料分析",
+      "menu_path": [
+        "物料验收",
+        "数据看板",
+        "材料分析"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/material-web/main/bigScreen/2003343300605509633",
+      "menu_id": "1960000000001000003",
+      "sys_module_code": "project_material"
+    },
+    {
+      "file": "008_项目管理-物料验收-物料首页.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "物料首页",
+      "menu_path": [
+        "物料验收",
+        "物料首页"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/material-web/main/bigScreen/2013802576499179520",
+      "menu_id": "1960000000001000001",
+      "sys_module_code": "project_material"
+    },
+    {
+      "file": "009_项目管理-物联管理-配置中心-环境监测.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "环境监测",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "环境监测"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/environment",
+      "menu_id": "1988063654689563001",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "010_项目管理-物料验收-数据看板-厂商分析.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "厂商分析",
+      "menu_path": [
+        "物料验收",
+        "数据看板",
+        "厂商分析"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/material-web/main/bigScreen/2003343300605509635",
+      "menu_id": "1960000000001000005",
+      "sys_module_code": "project_material"
+    },
+    {
+      "file": "011_项目管理-物联管理-控制中心-告警处理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "告警处理",
+      "menu_path": [
+        "物联管理",
+        "控制中心",
+        "告警处理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/controlCenter/alertHandling",
+      "menu_id": "2009516845949780056",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "012_项目管理-生产力管理-业务建模-基准数据.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "基准数据",
+      "menu_path": [
+        "生产力管理",
+        "业务建模",
+        "基准数据"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/pm-web/main/baseData",
+      "menu_id": "1871137272478080004",
+      "sys_module_code": "project_pm"
+    },
+    {
+      "file": "013_项目管理-物联管理-配置中心-基坑监测.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "基坑监测",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "基坑监测"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/foundationPitMonitor",
+      "menu_id": "1988063654689563014",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "014_项目管理-物联管理-数据中心-环境监测.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "环境监测",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "环境监测"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/environmentalMonitor",
+      "menu_id": "1988063654689562627",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "015_项目管理-视频管理-基础设置-行为关联.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "行为关联",
+      "menu_path": [
+        "视频管理",
+        "基础设置",
+        "行为关联"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-video-web/main/behaviorAssociation",
+      "menu_id": "1871137272476067137",
+      "sys_module_code": "project_video"
+    },
+    {
+      "file": "016_项目管理-视频管理-基础设置-ai晨会.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "AI晨会",
+      "menu_path": [
+        "视频管理",
+        "基础设置",
+        "AI晨会"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-video-web/main/aiMeeting",
+      "menu_id": "1871137272476067301",
+      "sys_module_code": "project_video"
+    },
+    {
+      "file": "017_项目管理-物联管理-配置中心-临边防护.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "临边防护",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "临边防护"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/limbProtection",
+      "menu_id": "2052648888090755072",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "018_项目管理-物料验收-台账中心.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "台账中心",
+      "menu_path": [
+        "物料验收",
+        "台账中心"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/material-web/main/ledgerCenter",
+      "menu_id": "1871137272476011113",
+      "sys_module_code": "project_material"
+    },
+    {
+      "file": "019_项目管理-物联管理-数据中心-基坑监测.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "基坑监测",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "基坑监测"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/foundationPitMonitor",
+      "menu_id": "1988063654689562628",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "020_项目管理-物料验收-数据看板-车辆分析.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "车辆分析",
+      "menu_path": [
+        "物料验收",
+        "数据看板",
+        "车辆分析"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/material-web/main/vehicleAnalysis",
+      "menu_id": "1871137272476011121",
+      "sys_module_code": "project_material"
+    },
+    {
+      "file": "021_项目管理-物联管理-数据中心-临边防护.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "临边防护",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "临边防护"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/edgeProtection",
+      "menu_id": "1988063654689562629",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "022_项目管理-物料验收-预警中心.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "预警中心",
+      "menu_path": [
+        "物料验收",
+        "预警中心"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/material-web/main/warningCenter",
+      "menu_id": "1871137272476011115",
+      "sys_module_code": "project_material"
+    },
+    {
+      "file": "023_项目管理-物联管理-配置中心-高支模.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "高支模",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "高支模"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/highMould",
+      "menu_id": "1988063654689563002",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "024_项目管理-物联管理-数据中心-自动喷淋.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "自动喷淋",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "自动喷淋"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/autoSpray",
+      "menu_id": "1999033059542069249",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "025_项目管理-物联管理-配置中心-高边坡.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "高边坡",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "高边坡"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/highSlope",
+      "menu_id": "1988063654689563003",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "026_项目管理-物料验收-基础设置.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "基础设置",
+      "menu_path": [
+        "物料验收",
+        "基础设置"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/material-web/main/basicSettings",
+      "menu_id": "1871137272476011114",
+      "sys_module_code": "project_material"
+    },
+    {
+      "file": "027_项目管理-物联管理-配置中心-标养室.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "标养室",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "标养室"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/standardCuring",
+      "menu_id": "1988063654689563012",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "028_项目管理-物联管理-数据中心-高支模.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "高支模",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "高支模"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/highMould",
+      "menu_id": "1988063654689562110",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "029_项目管理-物联管理-配置中心-大体积混凝土.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "大体积混凝土",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "大体积混凝土"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/bulkConcrete",
+      "menu_id": "1988063654689563004",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "030_项目管理-物料验收-管控中心.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "管控中心",
+      "menu_path": [
+        "物料验收",
+        "管控中心"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/material-web/main/controlCenter",
+      "menu_id": "1871137272476011117",
+      "sys_module_code": "project_material"
+    },
+    {
+      "file": "031_项目管理-物联管理-数据中心-高边坡.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "高边坡",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "高边坡"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/highSlope",
+      "menu_id": "1988063654689562111",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "032_项目管理-物联管理-数据中心-标养室.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "标养室",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "标养室"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/standardCuring",
+      "menu_id": "1988063654689562112",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "033_项目管理-物联管理-配置中心-气体监测.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "气体监测",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "气体监测"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/gas",
+      "menu_id": "1988063654689563006",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "034_项目管理-物联管理-数据中心-大体积混凝土.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "大体积混凝土",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "大体积混凝土"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/bulkConcrete",
+      "menu_id": "1988063654689562113",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "035_项目管理-物联管理-配置中心-智能广播.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "智能广播",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "智能广播"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/radio",
+      "menu_id": "1988063654689563005",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "036_项目管理-物联管理-配置中心-人员定位.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "人员定位",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "人员定位"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/person",
+      "menu_id": "1988063654689563007",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "037_项目管理-物联管理-数据中心-气体监测.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "气体监测",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "气体监测"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/gas",
+      "menu_id": "1988063654689562114",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "038_项目管理-物联管理-数据中心-智能广播.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "智能广播",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "智能广播"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/radio",
+      "menu_id": "1988063654689562115",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "039_项目管理-物联管理-配置中心-车辆定位.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "车辆定位",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "车辆定位"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/vehicle",
+      "menu_id": "1988063654689563008",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "040_项目管理-物联管理-数据中心-人员定位.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "人员定位",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "人员定位"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/person",
+      "menu_id": "1988063654689562116",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "041_项目管理-物联管理-配置中心-水质监测.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "水质监测",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "水质监测"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/waterQuality",
+      "menu_id": "1988063654689563009",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "042_项目管理-物联管理-配置中心-智能水表.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "智能水表",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "智能水表"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/water",
+      "menu_id": "1988063654689563010",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "043_项目管理-物联管理-数据中心-车辆定位.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "车辆定位",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "车辆定位"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/vehicle",
+      "menu_id": "1988063654689562117",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "044_项目管理-物联管理-配置中心-智能电表.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "智能电表",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "智能电表"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/electric",
+      "menu_id": "1988063654689563011",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "045_项目管理-物联管理-数据中心-水质监测.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "水质监测",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "水质监测"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/waterQuality",
+      "menu_id": "1988063654689562118",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "046_项目管理-物联管理-配置中心-智能安全帽.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "智能安全帽",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "智能安全帽"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/helmet",
+      "menu_id": "1988063654689563013",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "047_项目管理-物联管理-数据中心-智能水表.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "智能水表",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "智能水表"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/water",
+      "menu_id": "1988063654689562119",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "048_项目管理-物联管理-配置中心-安全步距.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "安全步距",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "安全步距"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/safetyStep",
+      "menu_id": "1988063654689563015",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "049_项目管理-物联管理-数据中心-智能电表.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "智能电表",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "智能电表"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/electric",
+      "menu_id": "1988063654689562120",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "050_项目管理-物联管理-数据中心-智能安全帽.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "智能安全帽",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "智能安全帽"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/helmet",
+      "menu_id": "1988063654689562121",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "051_项目管理-物联管理-配置中心-隧道工序识别.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "隧道工序识别",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "隧道工序识别"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/stepProcessConfig",
+      "menu_id": "1988063654689563016",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "052_项目管理-物联管理-数据中心-安全步距.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "安全步距",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "安全步距"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/safetyStep",
+      "menu_id": "1988063654689562122",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "053_项目管理-物联管理-配置中心-配电箱监测.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "配电箱监测",
+      "menu_path": [
+        "物联管理",
+        "配置中心",
+        "配电箱监测"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/settingCenter/distributionBox",
+      "menu_id": "1988063654689563017",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "054_项目管理-物联管理-数据中心-停车记录.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "停车记录",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "停车记录"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/park",
+      "menu_id": "1988063654689562123",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "055_项目管理-项目设置-wbs模板.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "WBS模板",
+      "menu_path": [
+        "项目设置",
+        "WBS模板"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/basic-data-web/configuration/wbsTemplate",
+      "menu_id": "1871136662217416739",
+      "sys_module_code": "project_basicdata"
+    },
+    {
+      "file": "056_项目管理-物联管理-数据中心-钢丝绳损伤.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "钢丝绳损伤",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "钢丝绳损伤"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/wirerope",
+      "menu_id": "1988063654689562124",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "057_项目管理-项目设置-wbs实例.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "WBS实例",
+      "menu_path": [
+        "项目设置",
+        "WBS实例"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/basic-data-web/configuration/wbsInstance",
+      "menu_id": "1871136662217416744",
+      "sys_module_code": "project_basicdata"
+    },
+    {
+      "file": "058_项目管理-物联管理-数据中心-车辆冲洗.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "车辆冲洗",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "车辆冲洗"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/vehicleWashing",
+      "menu_id": "1988063654689562126",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "059_项目管理-项目设置-人员信息.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "人员信息",
+      "menu_path": [
+        "项目设置",
+        "人员信息"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/basic-data-web/configuration/personaInfo",
+      "menu_id": "1871136662217416746",
+      "sys_module_code": "project_basicdata"
+    },
+    {
+      "file": "060_项目管理-物联管理-数据中心-升降机监测.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "升降机监测",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "升降机监测"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/elevator",
+      "menu_id": "1988063654689562127",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "061_项目管理-项目设置-基础设置-作业班组.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "作业班组",
+      "menu_path": [
+        "项目设置",
+        "基础设置",
+        "作业班组"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/basic-data-web/configuration/operationTeams",
+      "menu_id": "1871136662217416749",
+      "sys_module_code": "project_basicdata"
+    },
+    {
+      "file": "062_项目管理-物联管理-数据中心-卸料平台监测.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "卸料平台监测",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "卸料平台监测"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/discharging",
+      "menu_id": "1988063654689562128",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "063_项目管理-项目设置-基础设置-工作区域.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "工作区域",
+      "menu_path": [
+        "项目设置",
+        "基础设置",
+        "工作区域"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/basic-data-web/configuration/workArea",
+      "menu_id": "1871136662217416751",
+      "sys_module_code": "project_basicdata"
+    },
+    {
+      "file": "064_项目管理-项目设置-消息规则.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "消息规则",
+      "menu_path": [
+        "项目设置",
+        "消息规则"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/basic-data-web/configuration/messageRules",
+      "menu_id": "1871136662217416810",
+      "sys_module_code": "project_basicdata"
+    },
+    {
+      "file": "065_项目管理-物联管理-数据中心-配电箱监测.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "配电箱监测",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "配电箱监测"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/distributionBox",
+      "menu_id": "1988063654689562129",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "066_项目管理-物联管理-数据中心-架桥机.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "架桥机",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "架桥机"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/bridgeErection",
+      "menu_id": "1988063654689562133",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "067_项目管理-质量管理-质保体系-管理制度.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "管理制度",
+      "menu_path": [
+        "质量管理",
+        "质保体系",
+        "管理制度"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-quality-web/system/manageRegime/QUALITY",
+      "menu_id": "1871136662217416755",
+      "sys_module_code": "project_quality"
+    },
+    {
+      "file": "068_项目管理-质量管理-质保体系-组织机构.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "组织机构",
+      "menu_path": [
+        "质量管理",
+        "质保体系",
+        "组织机构"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-quality-web/system/orginationStructure",
+      "menu_id": "1871136662217416757",
+      "sys_module_code": "project_quality"
+    },
+    {
+      "file": "069_项目管理-物联管理-数据中心-龙门吊.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "龙门吊",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "龙门吊"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/frameCrane",
+      "menu_id": "1988063654689562134",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "070_项目管理-质量管理-质保体系-岗位职责.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "岗位职责",
+      "menu_path": [
+        "质量管理",
+        "质保体系",
+        "岗位职责"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-quality-web/system/duty/QUALITY",
+      "menu_id": "1871136662217416759",
+      "sys_module_code": "project_quality"
+    },
+    {
+      "file": "071_项目管理-物联管理-数据中心-摊铺碾压.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "摊铺碾压",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "摊铺碾压"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/paverCompactor",
+      "menu_id": "1988063654689562135",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "072_项目管理-物联管理-数据中心-塔机安拆.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "塔机安拆",
+      "menu_path": [
+        "物联管理",
+        "数据中心",
+        "塔机安拆"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/dataCenter/towerCraneAnChai",
+      "menu_id": "1988063654689562136",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "073_项目管理-质量管理-质保体系-责任书.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "责任书",
+      "menu_path": [
+        "质量管理",
+        "质保体系",
+        "责任书"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-quality-web/system/responsibilityLetter/QUALITY",
+      "menu_id": "1871136662217416761",
+      "sys_module_code": "project_quality"
+    },
+    {
+      "file": "074_项目管理-质量管理-质量检查-隐患排查.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "隐患排查",
+      "menu_path": [
+        "质量管理",
+        "质量检查",
+        "隐患排查"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-quality-web/inspect/hiddenDangerCheck/QUALITY",
+      "menu_id": "1871136662217416763",
+      "sys_module_code": "project_quality"
+    },
+    {
+      "file": "075_项目管理-质量管理-质量检查-巡检任务.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "巡检任务",
+      "menu_path": [
+        "质量管理",
+        "质量检查",
+        "巡检任务"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-quality-web/inspect/patrolTask/QUALITY",
+      "menu_id": "1871136662217416764",
+      "sys_module_code": "project_quality"
+    },
+    {
+      "file": "076_项目管理-项目设置-隧洞信息.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "隧洞信息",
+      "menu_path": [
+        "项目设置",
+        "隧洞信息"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/basic-data-web/configuration/tunnel",
+      "menu_id": "1871136662217426810",
+      "sys_module_code": "project_basicdata"
+    },
+    {
+      "file": "077_项目管理-质量管理-质量检查-整改记录.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "整改记录",
+      "menu_path": [
+        "质量管理",
+        "质量检查",
+        "整改记录"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-quality-web/inspect/rectification/QUALITY",
+      "menu_id": "1871136662217416766",
+      "sys_module_code": "project_quality"
+    },
+    {
+      "file": "078_项目管理-项目设置-车辆管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "车辆管理",
+      "menu_path": [
+        "项目设置",
+        "车辆管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/basic-data-web/configuration/vehicle",
+      "menu_id": "1871136662217426811",
+      "sys_module_code": "project_basicdata"
+    },
+    {
+      "file": "079_项目管理-质量管理-技术交底.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "技术交底",
+      "menu_path": [
+        "质量管理",
+        "技术交底"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-quality-web/technicExplain/QUALITY",
+      "menu_id": "1871136662217416767",
+      "sys_module_code": "project_quality"
+    },
+    {
+      "file": "080_项目管理-质量管理-质量报告.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "质量报告",
+      "menu_path": [
+        "质量管理",
+        "质量报告"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-quality-web/report/QUALITY",
+      "menu_id": "1871136662217416768",
+      "sys_module_code": "project_quality"
+    },
+    {
+      "file": "081_项目管理-质量管理-基础设置-质量检查库.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "质量检查库",
+      "menu_path": [
+        "质量管理",
+        "基础设置",
+        "质量检查库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-quality-web/baseSetting/checkLibrary/QUALITY",
+      "menu_id": "1871136662217416770",
+      "sys_module_code": "project_quality"
+    },
+    {
+      "file": "082_项目管理-质量管理-基础设置-编号规则.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "编号规则",
+      "menu_path": [
+        "质量管理",
+        "基础设置",
+        "编号规则"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-quality-web/baseSetting/codeRule/QUALITY",
+      "menu_id": "1871136662217416771",
+      "sys_module_code": "project_quality"
+    },
+    {
+      "file": "083_项目管理-质量管理-基础设置-流程表单管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "流程表单管理",
+      "menu_path": [
+        "质量管理",
+        "基础设置",
+        "流程表单管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-quality-web/configuration/formFlowConfig",
+      "menu_id": "1871136662217416772",
+      "sys_module_code": "project_quality"
+    },
+    {
+      "file": "084_项目管理-安全管理-安保体系-管理制度.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "管理制度",
+      "menu_path": [
+        "安全管理",
+        "安保体系",
+        "管理制度"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/system/manageRegime/SECURITY",
+      "menu_id": "1871136662217416775",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "085_项目管理-安全管理-安保体系-组织机构.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "组织机构",
+      "menu_path": [
+        "安全管理",
+        "安保体系",
+        "组织机构"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/system/orginationStructure",
+      "menu_id": "1871136662217416777",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "086_项目管理-安全管理-安保体系-岗位职责.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "岗位职责",
+      "menu_path": [
+        "安全管理",
+        "安保体系",
+        "岗位职责"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/system/duty/SECURITY",
+      "menu_id": "1871136662217416778",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "087_项目管理-安全管理-设备管理-设备信息.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "设备信息",
+      "menu_path": [
+        "安全管理",
+        "设备管理",
+        "设备信息"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/equipmentManagement/deviceInfo",
+      "menu_id": "1871136662217416780",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "088_项目管理-安全管理-安全检查-隐患排查.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "隐患排查",
+      "menu_path": [
+        "安全管理",
+        "安全检查",
+        "隐患排查"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/inspect/hiddenDangerCheck/SECURITY",
+      "menu_id": "1871136662217416781",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "089_项目管理-安全管理-安全检查-巡检任务.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "巡检任务",
+      "menu_path": [
+        "安全管理",
+        "安全检查",
+        "巡检任务"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/inspect/patrolTask/SECURITY",
+      "menu_id": "1871136662217416784",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "090_项目管理-安全管理-安全检查-整改记录.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "整改记录",
+      "menu_path": [
+        "安全管理",
+        "安全检查",
+        "整改记录"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/inspect/rectification/SECURITY",
+      "menu_id": "1871136662217416785",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "091_项目管理-安全管理-安全检查-安全评分.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "安全评分",
+      "menu_path": [
+        "安全管理",
+        "安全检查",
+        "安全评分"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/inspect/inspect",
+      "menu_id": "1871136662217416786",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "092_项目管理-安全管理-安全教育-岗前教育.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "岗前教育",
+      "menu_path": [
+        "安全管理",
+        "安全教育",
+        "岗前教育"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/safetyActivity/preEducation",
+      "menu_id": "1871136662217416787",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "093_项目管理-安全管理-安全教育-教育考试.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "教育考试",
+      "menu_path": [
+        "安全管理",
+        "安全教育",
+        "教育考试"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/safetyActivity/exam",
+      "menu_id": "1871136662217416788",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "094_项目管理-安全管理-安全教育-安全培训.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "安全培训",
+      "menu_path": [
+        "安全管理",
+        "安全教育",
+        "安全培训"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/safetyActivity/safetyTrain",
+      "menu_id": "1871136662217416789",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "095_项目管理-安全管理-安全教育-安全考核.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "安全考核",
+      "menu_path": [
+        "安全管理",
+        "安全教育",
+        "安全考核"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/safetyActivity/score",
+      "menu_id": "1871136662217416790",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "096_项目管理-安全管理-安全风险-辨识评估.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "辨识评估",
+      "menu_path": [
+        "安全管理",
+        "安全风险",
+        "辨识评估"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/dangerManage/dangerAssess",
+      "menu_id": "1871136662217416792",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "097_项目管理-安全管理-安全风险-分级管控.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "分级管控",
+      "menu_path": [
+        "安全管理",
+        "安全风险",
+        "分级管控"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/dangerManage/dangerManage",
+      "menu_id": "1871136662217416793",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "098_项目管理-安全管理-危大工程.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "危大工程",
+      "menu_path": [
+        "安全管理",
+        "危大工程"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/riskProject",
+      "menu_id": "1871136662217416794",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "099_项目管理-安全管理-安全风险-风险清单.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "风险清单",
+      "menu_path": [
+        "安全管理",
+        "安全风险",
+        "风险清单"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/main/riskList",
+      "menu_id": "2054030623206539267",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "100_项目管理-安全管理-应急管理-应急预案.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "应急预案",
+      "menu_path": [
+        "安全管理",
+        "应急管理",
+        "应急预案"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/emergencyManagement/emergencyPlan",
+      "menu_id": "1871136662217416795",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "101_项目管理-安全管理-安全风险-计划清单.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "计划清单",
+      "menu_path": [
+        "安全管理",
+        "安全风险",
+        "计划清单"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/main/planList",
+      "menu_id": "2054030623206539268",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "102_项目管理-安全管理-应急管理-应急演练.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "应急演练",
+      "menu_path": [
+        "安全管理",
+        "应急管理",
+        "应急演练"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/contingencyManagement/emergencyDrills",
+      "menu_id": "1871136662217416796",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "103_项目管理-安全管理-安全风险-执行清单.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "执行清单",
+      "menu_path": [
+        "安全管理",
+        "安全风险",
+        "执行清单"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/main/executeList",
+      "menu_id": "2054030623206539269",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "104_项目管理-安全管理-应急管理-应急资源.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "应急资源",
+      "menu_path": [
+        "安全管理",
+        "应急管理",
+        "应急资源"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/emergencyManagement/emergencySupplies",
+      "menu_id": "1871136662217416797",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "105_项目管理-安全管理-安全风险-执行情况.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "执行情况",
+      "menu_path": [
+        "安全管理",
+        "安全风险",
+        "执行情况"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/main/executeStatus",
+      "menu_id": "2054030623206539270",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "106_项目管理-安全管理-安全活动-安全交底.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "安全交底",
+      "menu_path": [
+        "安全管理",
+        "安全活动",
+        "安全交底"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/technicExplain/SECURITY",
+      "menu_id": "1871136662217416799",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "107_项目管理-安全管理-安全风险-安全风险库.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "安全风险库",
+      "menu_path": [
+        "安全管理",
+        "安全风险",
+        "安全风险库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/main/riskLibrary",
+      "menu_id": "2054030623206539271",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "108_项目管理-安全管理-安全活动-安全会议.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "安全会议",
+      "menu_path": [
+        "安全管理",
+        "安全活动",
+        "安全会议"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/safetyActivity/safetyConference",
+      "menu_id": "1871136662217416800",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "109_项目管理-安全管理-安全活动-专项活动.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "专项活动",
+      "menu_path": [
+        "安全管理",
+        "安全活动",
+        "专项活动"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/safetyActivity/specialTraining",
+      "menu_id": "1871136662217416801",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "110_项目管理-安全管理-临电管理-配电箱.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "配电箱",
+      "menu_path": [
+        "安全管理",
+        "临电管理",
+        "配电箱"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/electricManage/electricBox",
+      "menu_id": "1871136662217416803",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "111_项目管理-安全管理-目标管理-目标责任书.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "目标责任书",
+      "menu_path": [
+        "安全管理",
+        "目标管理",
+        "目标责任书"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/goalManagement/dutyConclusion/SECURITY",
+      "menu_id": "1871137272476065792",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "112_项目管理-安全管理-安全经费.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "安全经费",
+      "menu_path": [
+        "安全管理",
+        "安全经费"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/securityFunding",
+      "menu_id": "1871137272476065795",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "113_项目管理-安全管理-目标管理-目标考核.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "目标考核",
+      "menu_path": [
+        "安全管理",
+        "目标管理",
+        "目标考核"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/goalManagement/dutyAssessment/SECURITY",
+      "menu_id": "1871137272476065794",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "114_项目管理-安全管理-职业健康-防护用品.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "防护用品",
+      "menu_path": [
+        "安全管理",
+        "职业健康",
+        "防护用品"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/occupationHealth/protectiveArticle/SECURITY",
+      "menu_id": "1871137272476065796",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "115_项目管理-安全管理-事故管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "事故管理",
+      "menu_path": [
+        "安全管理",
+        "事故管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/accidentManage",
+      "menu_id": "1871137272476065798",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "116_项目管理-安全管理-职业健康-健康检查.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "健康检查",
+      "menu_path": [
+        "安全管理",
+        "职业健康",
+        "健康检查"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/occupationHealth/HealthCheck/SECURITY",
+      "menu_id": "1871137272476065799",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "117_项目管理-安全管理-安全报告.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "安全报告",
+      "menu_path": [
+        "安全管理",
+        "安全报告"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/report/SECURITY",
+      "menu_id": "1871137272476065800",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "118_项目管理-安全管理-安全日志.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "安全日志",
+      "menu_path": [
+        "安全管理",
+        "安全日志"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/configuration/workLog/1",
+      "menu_id": "1871137272476065801",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "119_项目管理-安全管理-基础设置-安全检查库.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "安全检查库",
+      "menu_path": [
+        "安全管理",
+        "基础设置",
+        "安全检查库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/baseSetting/checkLibrary/SECURITY",
+      "menu_id": "1871137272476065803",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "120_项目管理-安全管理-基础设置-行为积分库.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "行为积分库",
+      "menu_path": [
+        "安全管理",
+        "基础设置",
+        "行为积分库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/baseSetting/actionPointsLib/SECURITY",
+      "menu_id": "1871137272476065804",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "121_项目管理-安全管理-基础设置-考试题库.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "考试题库",
+      "menu_path": [
+        "安全管理",
+        "基础设置",
+        "考试题库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/baseSetting/questionsBank/SECURITY",
+      "menu_id": "1871137272476065805",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "122_项目管理-安全管理-基础设置-防护用品库.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "防护用品库",
+      "menu_path": [
+        "安全管理",
+        "基础设置",
+        "防护用品库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/baseSetting/materialWarehouse/SECURITY",
+      "menu_id": "1871137272476065806",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "123_项目管理-安全管理-基础设置-安全评分.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "安全评分",
+      "menu_path": [
+        "安全管理",
+        "基础设置",
+        "安全评分"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/baseSetting/securityScore/SECURITY",
+      "menu_id": "1871137272476065807",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "124_项目管理-安全管理-基础设置-安全风险库.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "安全风险库",
+      "menu_path": [
+        "安全管理",
+        "基础设置",
+        "安全风险库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/baseSetting/safetyRisk/SECURITY",
+      "menu_id": "1871137272476065808",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "125_项目管理-安全管理-基础设置-编号规则.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "编号规则",
+      "menu_path": [
+        "安全管理",
+        "基础设置",
+        "编号规则"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/baseSetting/codeRule/SECURITY",
+      "menu_id": "1871137272476065809",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "126_项目管理-安全管理-基础设置-流程表单管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "流程表单管理",
+      "menu_path": [
+        "安全管理",
+        "基础设置",
+        "流程表单管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/sphere-safety-web/configuration/formFlowConfig",
+      "menu_id": "1871137272476065810",
+      "sys_module_code": "project_security"
+    },
+    {
+      "file": "127_项目管理-bim管理-模型管理-bim模型.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "BIM模型",
+      "menu_path": [
+        "BIM管理",
+        "模型管理",
+        "BIM模型"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/bim-web/main/modelManager/bim",
+      "menu_id": "1871137272476065812",
+      "sys_module_code": "project_bim"
+    },
+    {
+      "file": "128_项目管理-bim管理-模型管理-集成模型.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "集成模型",
+      "menu_path": [
+        "BIM管理",
+        "模型管理",
+        "集成模型"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/bim-web/main/modelManager/integratedModel",
+      "menu_id": "1871137272476065813",
+      "sys_module_code": "project_bim"
+    },
+    {
+      "file": "129_项目管理-bim管理-模型管理-dwg模型.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "DWG模型",
+      "menu_path": [
+        "BIM管理",
+        "模型管理",
+        "DWG模型"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/bim-web/main/modelManager/dwg",
+      "menu_id": "1871137272476065815",
+      "sys_module_code": "project_bim"
+    },
+    {
+      "file": "130_项目管理-bim管理-gis管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "GIS管理",
+      "menu_path": [
+        "BIM管理",
+        "GIS管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/bim-web/main/modelManager/gis",
+      "menu_id": "1871137272476000113",
+      "sys_module_code": "project_bim"
+    },
+    {
+      "file": "131_项目管理-bim管理-场景管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "场景管理",
+      "menu_path": [
+        "BIM管理",
+        "场景管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/bim-web/main/projectManager",
+      "menu_id": "1871137272476065814",
+      "sys_module_code": "project_bim"
+    },
+    {
+      "file": "132_项目管理-bim管理-wbs映射.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "WBS映射",
+      "menu_path": [
+        "BIM管理",
+        "WBS映射"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/bim-web/main/wbsOperate",
+      "menu_id": "1871137272476065816",
+      "sys_module_code": "project_bim"
+    },
+    {
+      "file": "133_项目管理-进度管理-进度计划.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "进度计划",
+      "menu_path": [
+        "进度管理",
+        "进度计划"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/plan-manager-web/main/schedule/list",
+      "menu_id": "1871137272476065818",
+      "sys_module_code": "project_plan"
+    },
+    {
+      "file": "134_项目管理-进度管理-实际进度.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "实际进度",
+      "menu_path": [
+        "进度管理",
+        "实际进度"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/plan-manager-web/main/actual/list",
+      "menu_id": "1871137272476065835",
+      "sys_module_code": "project_plan"
+    },
+    {
+      "file": "135_项目管理-进度管理-进度跟踪-进度报警.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "进度报警",
+      "menu_path": [
+        "进度管理",
+        "进度跟踪",
+        "进度报警"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/plan-manager-web/main/progressTrack/warnList",
+      "menu_id": "1871137272476065841",
+      "sys_module_code": "project_plan"
+    },
+    {
+      "file": "136_项目管理-进度管理-进度跟踪-整改记录.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "整改记录",
+      "menu_path": [
+        "进度管理",
+        "进度跟踪",
+        "整改记录"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/plan-manager-web/main/progressTrack/rectificationRecord",
+      "menu_id": "1871137272476065846",
+      "sys_module_code": "project_plan"
+    },
+    {
+      "file": "137_项目管理-进度管理-bim沙盘.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "BIM沙盘",
+      "menu_path": [
+        "进度管理",
+        "BIM沙盘"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/plan-manager-web/main/sandbox",
+      "menu_id": "1871137272476065847",
+      "sys_module_code": "project_plan"
+    },
+    {
+      "file": "138_项目管理-进度管理-进度报告-投资进度月报.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "投资进度月报",
+      "menu_path": [
+        "进度管理",
+        "进度报告",
+        "投资进度月报"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/plan-manager-web/main/report/monthInvest",
+      "menu_id": "1871137272476065849",
+      "sys_module_code": "project_plan"
+    },
+    {
+      "file": "139_项目管理-进度管理-进度报告-项目进展月报.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "项目进展月报",
+      "menu_path": [
+        "进度管理",
+        "进度报告",
+        "项目进展月报"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/plan-manager-web/main/report/monthProgress",
+      "menu_id": "1871137272476065850",
+      "sys_module_code": "project_plan"
+    },
+    {
+      "file": "140_项目管理-进度管理-施工日志.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "施工日志",
+      "menu_path": [
+        "进度管理",
+        "施工日志"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/plan-manager-web/configuration/workLog/2",
+      "menu_id": "1871137272476065852",
+      "sys_module_code": "project_plan"
+    },
+    {
+      "file": "141_项目管理-资料管理-项目资料.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "项目资料",
+      "menu_path": [
+        "资料管理",
+        "项目资料"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/doc-web/dataManagement/groupData",
+      "menu_id": "1871137272476065853",
+      "sys_module_code": "project_doc"
+    },
+    {
+      "file": "142_项目管理-资料管理-基础设置.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "基础设置",
+      "menu_path": [
+        "资料管理",
+        "基础设置"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/doc-web/basicSettings/dataAuth",
+      "menu_id": "1871137272476065855",
+      "sys_module_code": "project_doc"
+    },
+    {
+      "file": "143_项目管理-进度管理-基础设置-日历模板.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "日历模板",
+      "menu_path": [
+        "进度管理",
+        "基础设置",
+        "日历模板"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/plan-manager-web/main/baseSettings/calendarTemplate",
+      "menu_id": "1871137272476065854",
+      "sys_module_code": "project_plan"
+    },
+    {
+      "file": "144_项目管理-进度管理-基础设置-进度报警.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "进度报警",
+      "menu_path": [
+        "进度管理",
+        "基础设置",
+        "进度报警"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/plan-manager-web/main/baseSettings/warnRule",
+      "menu_id": "1871137272476065858",
+      "sys_module_code": "project_plan"
+    },
+    {
+      "file": "145_项目管理-进度管理-基础设置-流程表单管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "流程表单管理",
+      "menu_path": [
+        "进度管理",
+        "基础设置",
+        "流程表单管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/plan-manager-web/configuration/formFlowConfig",
+      "menu_id": "1871137272476065861",
+      "sys_module_code": "project_plan"
+    },
+    {
+      "file": "146_项目管理-销项台账-模型问题台账.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "模型问题台账",
+      "menu_path": [
+        "销项台账",
+        "模型问题台账"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/ledger-web/main/modelManager/annoProblem",
+      "menu_id": "1871137272476065884",
+      "sys_module_code": "project_bim"
+    },
+    {
+      "file": "147_项目管理-图纸管理-图纸管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "图纸管理",
+      "menu_path": [
+        "图纸管理",
+        "图纸管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/drawing-manager-web/main/drawingManager/drawing",
+      "menu_id": "1871137272476065890",
+      "sys_module_code": "project_drawing"
+    },
+    {
+      "file": "148_项目管理-图纸管理-变更管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "变更管理",
+      "menu_path": [
+        "图纸管理",
+        "变更管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/drawing-manager-web/main/drawingManager/changeManage",
+      "menu_id": "1871137272476065903",
+      "sys_module_code": "project_drawing"
+    },
+    {
+      "file": "149_项目管理-图纸管理-历史版本.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "历史版本",
+      "menu_path": [
+        "图纸管理",
+        "历史版本"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/drawing-manager-web/main/drawingManager/version",
+      "menu_id": "1871137272476065910",
+      "sys_module_code": "project_drawing"
+    },
+    {
+      "file": "150_项目管理-劳务管理-项目看板.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "项目看板",
+      "menu_path": [
+        "劳务管理",
+        "项目看板"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/kanban",
+      "menu_id": "1871137272476067078",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "151_项目管理-物联管理-设备管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "设备管理",
+      "menu_path": [
+        "物联管理",
+        "设备管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/iotDeviceManagement",
+      "menu_id": "1871137272476067065",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "152_项目管理-视频管理-设备管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "设备管理",
+      "menu_path": [
+        "视频管理",
+        "设备管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-video-web/main/videoDeviceManagement",
+      "menu_id": "1871137272476067068",
+      "sys_module_code": "project_video"
+    },
+    {
+      "file": "153_项目管理-视频管理-延时摄影-视频列表.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "视频列表",
+      "menu_path": [
+        "视频管理",
+        "延时摄影",
+        "视频列表"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-video-web/main/timeLapse/videoList",
+      "menu_id": "1871137272476067129",
+      "sys_module_code": "project_video"
+    },
+    {
+      "file": "154_项目管理-物联管理-账户管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "账户管理",
+      "menu_path": [
+        "物联管理",
+        "账户管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/accountManagement",
+      "menu_id": "1871137272476067066",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "155_项目管理-物联管理-密钥管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "密钥管理",
+      "menu_path": [
+        "物联管理",
+        "密钥管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/secretKeyManagement",
+      "menu_id": "1999033059542069250",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "156_项目管理-视频管理-延时摄影-延时配置.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "延时配置",
+      "menu_path": [
+        "视频管理",
+        "延时摄影",
+        "延时配置"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-video-web/main/timeLapse/config",
+      "menu_id": "1871137272476067130",
+      "sys_module_code": "project_video"
+    },
+    {
+      "file": "157_项目管理-视频管理-视频ai.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "视频AI",
+      "menu_path": [
+        "视频管理",
+        "视频AI"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-video-web/main/videoAi",
+      "menu_id": "1871137272476067131",
+      "sys_module_code": "project_video"
+    },
+    {
+      "file": "158_项目管理-物联管理-设备分布图.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "设备分布图",
+      "menu_path": [
+        "物联管理",
+        "设备分布图"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-web/main/deviceDistribution",
+      "menu_id": "1988063654689562630",
+      "sys_module_code": "project_iot"
+    },
+    {
+      "file": "159_项目管理-视频管理-无人机管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "无人机管理",
+      "menu_path": [
+        "视频管理",
+        "无人机管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-video-web/main/droneDeviceManagement",
+      "menu_id": "1871137272476067069",
+      "sys_module_code": "project_video"
+    },
+    {
+      "file": "160_项目管理-劳务管理-人员信息-班组管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "班组管理",
+      "menu_path": [
+        "劳务管理",
+        "人员信息",
+        "班组管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/teamManage",
+      "menu_id": "1871137272476067007",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "161_项目管理-劳务管理-人员信息-花名册管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "花名册管理",
+      "menu_path": [
+        "劳务管理",
+        "人员信息",
+        "花名册管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/rosterManage",
+      "menu_id": "1871137272476067008",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "162_项目管理-设备控制-喷淋控制.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "喷淋控制",
+      "menu_path": [
+        "设备控制",
+        "喷淋控制"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-device-web/main/deviceControl/SPRAY",
+      "menu_id": "1999033059542069253",
+      "sys_module_code": "project_iot_device"
+    },
+    {
+      "file": "163_项目管理-劳务管理-人员信息-班组长权限配置.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "班组长权限配置",
+      "menu_path": [
+        "劳务管理",
+        "人员信息",
+        "班组长权限配置"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/teamLeaderManage",
+      "menu_id": "1871137272476067009",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "164_项目管理-设备控制-智能广播.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "智能广播",
+      "menu_path": [
+        "设备控制",
+        "智能广播"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/iot-device-web/main/deviceControl/RADIO",
+      "menu_id": "2009516845949779977",
+      "sys_module_code": "project_iot_device"
+    },
+    {
+      "file": "165_项目管理-劳务管理-人员信息-访客管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "访客管理",
+      "menu_path": [
+        "劳务管理",
+        "人员信息",
+        "访客管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/visitorManage",
+      "menu_id": "1871137272476067079",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "166_项目管理-劳务管理-考勤管理-考勤日报.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "考勤日报",
+      "menu_path": [
+        "劳务管理",
+        "考勤管理",
+        "考勤日报"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/attendanceDailyReport",
+      "menu_id": "1871137272476067011",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "167_项目管理-劳务管理-考勤管理-考勤月报.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "考勤月报",
+      "menu_path": [
+        "劳务管理",
+        "考勤管理",
+        "考勤月报"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/attendanceMonthlyReport",
+      "menu_id": "1871137272476067012",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "168_项目管理-劳务管理-考勤管理-打卡记录.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "打卡记录",
+      "menu_path": [
+        "劳务管理",
+        "考勤管理",
+        "打卡记录"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/attendanceRecord",
+      "menu_id": "1871137272476067013",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "169_项目管理-劳务管理-考勤管理-关键岗位考勤管理.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "关键岗位考勤管理",
+      "menu_path": [
+        "劳务管理",
+        "考勤管理",
+        "关键岗位考勤管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/keyPositionAttendanceManage",
+      "menu_id": "1871137272476067014",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "170_项目管理-劳务管理-考勤设备管理-设备列表.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "设备列表",
+      "menu_path": [
+        "劳务管理",
+        "考勤设备管理",
+        "设备列表"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/attendanceDeviceManage",
+      "menu_id": "1871137272476067016",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "171_项目管理-劳务管理-考勤设备管理-场布设置.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "场布设置",
+      "menu_path": [
+        "劳务管理",
+        "考勤设备管理",
+        "场布设置"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/attendanceSiteManage",
+      "menu_id": "1871137272476067017",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "172_项目管理-劳务管理-考勤设备管理-场布图.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "场布图",
+      "menu_path": [
+        "劳务管理",
+        "考勤设备管理",
+        "场布图"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/attendanceSiteMap",
+      "menu_id": "1871137272476067018",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "173_项目管理-劳务管理-考勤设备管理-移动考勤配置.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "移动考勤配置",
+      "menu_path": [
+        "劳务管理",
+        "考勤设备管理",
+        "移动考勤配置"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/mobileAttendanceSetting",
+      "menu_id": "1871137272476067019",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "174_项目管理-劳务管理-统计分析-工人属性.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "工人属性",
+      "menu_path": [
+        "劳务管理",
+        "统计分析",
+        "工人属性"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/workersStats",
+      "menu_id": "1871137272476067081",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "175_项目管理-劳务管理-统计分析-出勤分析.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "出勤分析",
+      "menu_path": [
+        "劳务管理",
+        "统计分析",
+        "出勤分析"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/attendanceStats",
+      "menu_id": "1871137272476067082",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "176_项目管理-劳务管理-统计分析-流动性分析.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "流动性分析",
+      "menu_path": [
+        "劳务管理",
+        "统计分析",
+        "流动性分析"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/turnoverStats",
+      "menu_id": "1871137272476067083",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "177_项目管理-劳务管理-统计分析-项目情况表.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "项目情况表",
+      "menu_path": [
+        "劳务管理",
+        "统计分析",
+        "项目情况表"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/projectsTable",
+      "menu_id": "1871137272476067084",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "178_项目管理-劳务管理-预警中心-预警记录.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "预警记录",
+      "menu_path": [
+        "劳务管理",
+        "预警中心",
+        "预警记录"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/warningRecord",
+      "menu_id": "1871137272476067086",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "179_项目管理-劳务管理-预警中心-考勤率预警.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "考勤率预警",
+      "menu_path": [
+        "劳务管理",
+        "预警中心",
+        "考勤率预警"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/attendanceRateWarning",
+      "menu_id": "1871137272476067087",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "180_项目管理-劳务管理-安全教育-培训统计分析.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "培训统计分析",
+      "menu_path": [
+        "劳务管理",
+        "安全教育",
+        "培训统计分析"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/trainingStats/LABOR",
+      "menu_id": "1871137272476067089",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "181_项目管理-劳务管理-安全教育-班前教育.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "班前教育",
+      "menu_path": [
+        "劳务管理",
+        "安全教育",
+        "班前教育"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/preShiftEdu/LABOR",
+      "menu_id": "1871137272476067090",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "182_项目管理-劳务管理-安全教育-培训任务.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "培训任务",
+      "menu_path": [
+        "劳务管理",
+        "安全教育",
+        "培训任务"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/trainingTasks/LABOR",
+      "menu_id": "1871137272476067091",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "183_项目管理-劳务管理-安全教育-考试试卷.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "考试试卷",
+      "menu_path": [
+        "劳务管理",
+        "安全教育",
+        "考试试卷"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/examPaper/LABOR",
+      "menu_id": "1871137272476067092",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "184_项目管理-劳务管理-评价中心-人员黑名单.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "人员黑名单",
+      "menu_path": [
+        "劳务管理",
+        "评价中心",
+        "人员黑名单"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/restrictedPersons/LABOR",
+      "menu_id": "1871137272476067094",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "185_项目管理-劳务管理-评价中心-奖罚记录.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "奖罚记录",
+      "menu_path": [
+        "劳务管理",
+        "评价中心",
+        "奖罚记录"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/rewardsDisciplinaryRecord/LABOR",
+      "menu_id": "1871137272476067095",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "186_项目管理-劳务管理-报表中心.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "报表中心",
+      "menu_path": [
+        "劳务管理",
+        "报表中心"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/report",
+      "menu_id": "1871137272476067096",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "187_项目管理-劳务管理-基础设置-规则设置.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "规则设置",
+      "menu_path": [
+        "劳务管理",
+        "基础设置",
+        "规则设置"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/ruleSetting",
+      "menu_id": "1871137272476067021",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "188_项目管理-劳务管理-基础设置-考勤规则设置.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "考勤规则设置",
+      "menu_path": [
+        "劳务管理",
+        "基础设置",
+        "考勤规则设置"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/attendanceRuleSetting",
+      "menu_id": "1871137272476067022",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "189_项目管理-劳务管理-基础设置-考试题库.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "考试题库",
+      "menu_path": [
+        "劳务管理",
+        "基础设置",
+        "考试题库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/questionsBank/LABOR",
+      "menu_id": "1871137272476067097",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "190_项目管理-劳务管理-人员定位.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "人员定位",
+      "menu_path": [
+        "劳务管理",
+        "人员定位"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/labor-web/main/bigScreen/2041410034134417408",
+      "menu_id": "2041410034134417408",
+      "sys_module_code": "project_labor"
+    },
+    {
+      "file": "191_项目管理-指挥中心.yaml",
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "指挥中心",
+      "menu_path": [
+        "指挥中心"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/builder/big-screen",
+      "menu_id": "2009516845949779968",
+      "sys_module_code": "project_big_screen"
+    },
+    {
+      "file": "192_企业管理-安全管理-安全风险-安全风险库.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "安全风险库",
+      "menu_path": [
+        "安全管理",
+        "安全风险",
+        "安全风险库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/sg-sphere-web/main/ent/riskLibrary",
+      "menu_id": "2054030623206539266",
+      "sys_module_code": "cmp_sg_sphere"
+    },
+    {
+      "file": "193_企业管理-企业设置-fbx模型.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "FBX模型",
+      "menu_path": [
+        "企业设置",
+        "FBX模型"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/bim-web/main/fbxManager",
+      "menu_id": "1871137272476065915",
+      "sys_module_code": "cmp_bim"
+    },
+    {
+      "file": "194_企业管理-企业设置-gis管理.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "GIS管理",
+      "menu_path": [
+        "企业设置",
+        "GIS管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/bim-web/main/modelManager/entGis",
+      "menu_id": "1871137272476065917",
+      "sys_module_code": "cmp_bim"
+    },
+    {
+      "file": "195_企业管理-企业设置-资料目录.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "资料目录",
+      "menu_path": [
+        "企业设置",
+        "资料目录"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/bim-web/main/dirManager",
+      "menu_id": "1871137273476066916",
+      "sys_module_code": "cmp_doc"
+    },
+    {
+      "file": "196_企业管理-劳务管理-公司看板.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "公司看板",
+      "menu_path": [
+        "劳务管理",
+        "公司看板"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/kanban",
+      "menu_id": "1871137272476067048",
+      "sys_module_code": "cmp_labor"
+    },
+    {
+      "file": "197_企业管理-企业设置-行为积分库.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "行为积分库",
+      "menu_path": [
+        "企业设置",
+        "行为积分库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/bim-web/main/ent/actionPointsLib/LABOR",
+      "menu_id": "1871137272476067046",
+      "sys_module_code": "cmp_basicdata"
+    },
+    {
+      "file": "198_企业管理-企业设置-考试题库.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "考试题库",
+      "menu_path": [
+        "企业设置",
+        "考试题库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/bim-web/main/ent/questionsBank/LABOR",
+      "menu_id": "1871137272476067047",
+      "sys_module_code": "cmp_basicdata"
+    },
+    {
+      "file": "199_企业管理-企业设置-材料管理.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "材料管理",
+      "menu_path": [
+        "企业设置",
+        "材料管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/bim-web/main/materialManagement",
+      "menu_id": "1871137272476011110",
+      "sys_module_code": "cmp_material"
+    },
+    {
+      "file": "200_企业管理-劳务管理-数据中心-项目库.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "项目库",
+      "menu_path": [
+        "劳务管理",
+        "数据中心",
+        "项目库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/projectsLib",
+      "menu_id": "1871137272476067050",
+      "sys_module_code": "cmp_labor"
+    },
+    {
+      "file": "201_企业管理-劳务管理-数据中心-参建单位库.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "参建单位库",
+      "menu_path": [
+        "劳务管理",
+        "数据中心",
+        "参建单位库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/suppliersLib",
+      "menu_id": "1871137272476067051",
+      "sys_module_code": "cmp_labor"
+    },
+    {
+      "file": "202_企业管理-劳务管理-数据中心-人员库.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "人员库",
+      "menu_path": [
+        "劳务管理",
+        "数据中心",
+        "人员库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/personsLib",
+      "menu_id": "1871137272476067052",
+      "sys_module_code": "cmp_labor"
+    },
+    {
+      "file": "203_企业管理-劳务管理-统计分析-工人属性.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "工人属性",
+      "menu_path": [
+        "劳务管理",
+        "统计分析",
+        "工人属性"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/workersStats",
+      "menu_id": "1871137272476067054",
+      "sys_module_code": "cmp_labor"
+    },
+    {
+      "file": "204_企业管理-劳务管理-统计分析-出勤分析.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "出勤分析",
+      "menu_path": [
+        "劳务管理",
+        "统计分析",
+        "出勤分析"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/attendanceStats",
+      "menu_id": "1871137272476067055",
+      "sys_module_code": "cmp_labor"
+    },
+    {
+      "file": "205_企业管理-劳务管理-统计分析-流动性分析.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "流动性分析",
+      "menu_path": [
+        "劳务管理",
+        "统计分析",
+        "流动性分析"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/turnoverStats",
+      "menu_id": "1871137272476067056",
+      "sys_module_code": "cmp_labor"
+    },
+    {
+      "file": "206_企业管理-劳务管理-统计分析-项目情况表.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "项目情况表",
+      "menu_path": [
+        "劳务管理",
+        "统计分析",
+        "项目情况表"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/projectsTable",
+      "menu_id": "1871137272476067057",
+      "sys_module_code": "cmp_labor"
+    },
+    {
+      "file": "207_企业管理-劳务管理-预警中心-登记预警.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "登记预警",
+      "menu_path": [
+        "劳务管理",
+        "预警中心",
+        "登记预警"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/registerWarning",
+      "menu_id": "1871137272476067059",
+      "sys_module_code": "cmp_labor"
+    },
+    {
+      "file": "208_企业管理-劳务管理-预警中心-在岗预警.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "在岗预警",
+      "menu_path": [
+        "劳务管理",
+        "预警中心",
+        "在岗预警"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/onTheJobWarning",
+      "menu_id": "1871137272476067070",
+      "sys_module_code": "cmp_labor"
+    },
+    {
+      "file": "209_企业管理-劳务管理-预警中心-考勤率预警.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "考勤率预警",
+      "menu_path": [
+        "劳务管理",
+        "预警中心",
+        "考勤率预警"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/attendanceRateWarning",
+      "menu_id": "1871137272476067071",
+      "sys_module_code": "cmp_labor"
+    },
+    {
+      "file": "210_企业管理-劳务管理-安全教育-培训统计分析.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "培训统计分析",
+      "menu_path": [
+        "劳务管理",
+        "安全教育",
+        "培训统计分析"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/trainingStats/LABOR",
+      "menu_id": "1871137272476067073",
+      "sys_module_code": "cmp_labor_edu"
+    },
+    {
+      "file": "211_企业管理-劳务管理-评价中心-人员黑名单.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "人员黑名单",
+      "menu_path": [
+        "劳务管理",
+        "评价中心",
+        "人员黑名单"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/restrictedPersons/LABOR",
+      "menu_id": "1871137272476067075",
+      "sys_module_code": "cmp_labor"
+    },
+    {
+      "file": "212_企业管理-劳务管理-评价中心-评价规则.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "评价规则",
+      "menu_path": [
+        "劳务管理",
+        "评价中心",
+        "评价规则"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/assessmentRuleSetting/LABOR",
+      "menu_id": "1871137272476067076",
+      "sys_module_code": "cmp_labor"
+    },
+    {
+      "file": "213_企业管理-劳务管理-评价中心-奖罚记录.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "奖罚记录",
+      "menu_path": [
+        "劳务管理",
+        "评价中心",
+        "奖罚记录"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/rewardsDisciplinaryRecord/LABOR",
+      "menu_id": "1871137272476067077",
+      "sys_module_code": "cmp_labor"
+    },
+    {
+      "file": "214_企业管理-劳务管理-基础设置-vip巡检.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "VIP巡检",
+      "menu_path": [
+        "劳务管理",
+        "基础设置",
+        "VIP巡检"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/vipPatrol",
+      "menu_id": "1871137272476067002",
+      "sys_module_code": "cmp_labor"
+    },
+    {
+      "file": "215_企业管理-劳务管理-基础设置-规则设置.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "规则设置",
+      "menu_path": [
+        "劳务管理",
+        "基础设置",
+        "规则设置"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/ruleSetting",
+      "menu_id": "1871137272476067003",
+      "sys_module_code": "cmp_labor"
+    },
+    {
+      "file": "216_企业管理-劳务管理-基础设置-考勤规则设置.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "考勤规则设置",
+      "menu_path": [
+        "劳务管理",
+        "基础设置",
+        "考勤规则设置"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/labor-web/main/ent/attendanceRuleSetting",
+      "menu_id": "1871137272476067004",
+      "sys_module_code": "cmp_labor"
+    },
+    {
+      "file": "217_企业管理-物料验收-物料首页.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "物料首页",
+      "menu_path": [
+        "物料验收",
+        "物料首页"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/material-web/main/bigScreen/2036722660284563456",
+      "menu_id": "2036737183318016001",
+      "sys_module_code": "cmp_material"
+    },
+    {
+      "file": "218_企业管理-物料验收-预警中心.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "预警中心",
+      "menu_path": [
+        "物料验收",
+        "预警中心"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/material-web/main/ent/warningCenter",
+      "menu_id": "2036737183318016002",
+      "sys_module_code": "cmp_material"
+    },
+    {
+      "file": "219_企业管理-指挥中心.yaml",
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "指挥中心",
+      "menu_path": [
+        "指挥中心"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/cmp/big-screen",
+      "menu_id": "2009516845949779967",
+      "sys_module_code": "cmp_big_screen"
+    },
+    {
+      "file": "220_系统管理-组织结构.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "组织结构",
+      "menu_path": [
+        "组织结构"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder/companyprofile",
+      "menu_id": "1871137272476065918",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "221_系统管理-供应商管理.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "供应商管理",
+      "menu_path": [
+        "供应商管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder/supplierManagement",
+      "menu_id": "1871137272476065919",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "222_系统管理-项目管理.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "项目管理",
+      "menu_path": [
+        "项目管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder/projectManagement",
+      "menu_id": "1871137272476065920",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "223_系统管理-角色管理.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "角色管理",
+      "menu_path": [
+        "角色管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder/role",
+      "menu_id": "1871137272476065937",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "224_系统管理-企业人员.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "企业人员",
+      "menu_path": [
+        "企业人员"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder/enterprise",
+      "menu_id": "1871137272476065943",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "225_系统管理-从业人员.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "从业人员",
+      "menu_path": [
+        "从业人员"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder/personnel",
+      "menu_id": "1871137272476065946",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "226_系统管理-应用配置-进度管理-日历模板.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "日历模板",
+      "menu_path": [
+        "应用配置",
+        "进度管理",
+        "日历模板"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder-setting-web/main/baseSettings/entCalendarTemplate",
+      "menu_id": "1871137272476065945",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "227_系统管理-应用配置-进度管理-进度报警.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "进度报警",
+      "menu_path": [
+        "应用配置",
+        "进度管理",
+        "进度报警"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder-setting-web/main/baseSettings/entWarnRule",
+      "menu_id": "1871137272476065947",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "228_系统管理-应用配置-进度管理-项目进展节点配置.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "项目进展节点配置",
+      "menu_path": [
+        "应用配置",
+        "进度管理",
+        "项目进展节点配置"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder-setting-web/main/baseSettings/progressNode",
+      "menu_id": "1871137272476065948",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "229_系统管理-应用配置-安全管理-安全检查库.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "安全检查库",
+      "menu_path": [
+        "应用配置",
+        "安全管理",
+        "安全检查库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder-setting-web/baseSetting/checkLibrary/SECURITY",
+      "menu_id": "1871137272476065950",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "230_系统管理-应用配置-安全管理-安全风险库.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "安全风险库",
+      "menu_path": [
+        "应用配置",
+        "安全管理",
+        "安全风险库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder-setting-web/baseSetting/safetyRisk/SECURITY",
+      "menu_id": "1871137272476065951",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "231_系统管理-应用配置-安全管理-考试题库.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "考试题库",
+      "menu_path": [
+        "应用配置",
+        "安全管理",
+        "考试题库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder-setting-web/baseSetting/questionsBank/SECURITY",
+      "menu_id": "1871137272476065952",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "232_系统管理-应用配置-安全管理-防护用品库.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "防护用品库",
+      "menu_path": [
+        "应用配置",
+        "安全管理",
+        "防护用品库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder-setting-web/baseSetting/materialWarehouse/SECURITY",
+      "menu_id": "1871137272476065953",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "233_系统管理-应用配置-安全管理-行为积分库.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "行为积分库",
+      "menu_path": [
+        "应用配置",
+        "安全管理",
+        "行为积分库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder-setting-web/baseSetting/actionPointsLib/SECURITY",
+      "menu_id": "1871137272476065954",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "234_系统管理-应用配置-安全管理-安全评分.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "安全评分",
+      "menu_path": [
+        "应用配置",
+        "安全管理",
+        "安全评分"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder-setting-web/baseSetting/securityScore/SECURITY",
+      "menu_id": "1871137272476065955",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "235_系统管理-应用配置-质量管理-质量检查库.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "质量检查库",
+      "menu_path": [
+        "应用配置",
+        "质量管理",
+        "质量检查库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder-setting-web/baseSetting/checkLibrary/QUALITY",
+      "menu_id": "1871137272476065957",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "236_系统管理-应用配置-属性模板.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "属性模板",
+      "menu_path": [
+        "应用配置",
+        "属性模板"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder-setting-web/builder/attributeTemplate",
+      "menu_id": "1871137272476065958",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "237_系统管理-流程模板.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "流程模板",
+      "menu_path": [
+        "流程模板"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder/flow-template",
+      "menu_id": "1871137272476065959",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "238_系统管理-数据字典.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "数据字典",
+      "menu_path": [
+        "数据字典"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder/data-dictionary",
+      "menu_id": "1871137272476065960",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "239_系统管理-第三方登录.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "第三方登录",
+      "menu_path": [
+        "第三方登录"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder/thirdPartyLogin",
+      "menu_id": "2054839539238699010",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "240_系统管理-应用配置-物联配置.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "物联配置",
+      "menu_path": [
+        "应用配置",
+        "物联配置"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/builder-setting-web/builder/iotConfig",
+      "menu_id": "1871137272476065962",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "241_系统管理-系统配置-界面配置.yaml",
+      "module": "系统管理",
+      "module_code": "ent",
+      "menu": "界面配置",
+      "menu_path": [
+        "系统配置",
+        "界面配置"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/center/basic-data-web/configuration/interface",
+      "menu_id": "1872088383586672641",
+      "sys_module_code": "ent"
+    },
+    {
+      "file": "242_配置管理-bi配置-数据大屏.yaml",
+      "module": "配置管理",
+      "module_code": "config",
+      "menu": "数据大屏",
+      "menu_path": [
+        "BI配置",
+        "数据大屏"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/bi/config/screen",
+      "menu_id": "1871137272476065965",
+      "sys_module_code": "config"
+    },
+    {
+      "file": "243_配置管理-bi配置-数据集.yaml",
+      "module": "配置管理",
+      "module_code": "config",
+      "menu": "数据集",
+      "menu_path": [
+        "BI配置",
+        "数据集"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/bi/config/dataset",
+      "menu_id": "1871137272476065966",
+      "sys_module_code": "config"
+    },
+    {
+      "file": "244_配置管理-bi配置-数据源.yaml",
+      "module": "配置管理",
+      "module_code": "config",
+      "menu": "数据源",
+      "menu_path": [
+        "BI配置",
+        "数据源"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/bi/config/datasource",
+      "menu_id": "1871137272476065967",
+      "sys_module_code": "config"
+    },
+    {
+      "file": "245_配置管理-bi配置-模板管理.yaml",
+      "module": "配置管理",
+      "module_code": "config",
+      "menu": "模板管理",
+      "menu_path": [
+        "BI配置",
+        "模板管理"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/bi/config/template",
+      "menu_id": "1871137272476065968",
+      "sys_module_code": "config"
+    },
+    {
+      "file": "246_配置管理-bi配置-素材库.yaml",
+      "module": "配置管理",
+      "module_code": "config",
+      "menu": "素材库",
+      "menu_path": [
+        "BI配置",
+        "素材库"
+      ],
+      "url": "http://192.168.13.178:8182/#/home/bi/config/materiallibrary",
+      "menu_id": "1871137272476065969",
+      "sys_module_code": "config"
+    }
+  ],
+  "skipped": [
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "工地大脑",
+      "menu_path": [
+        "指挥中心",
+        "工地大脑"
+      ],
+      "menu_id": "2038443124904165376",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "视频监控",
+      "menu_path": [
+        "指挥中心",
+        "视频管理",
+        "视频监控"
+      ],
+      "menu_id": "2038443124904165378",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "视频AI",
+      "menu_path": [
+        "指挥中心",
+        "视频管理",
+        "视频AI"
+      ],
+      "menu_id": "2038443124904165379",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "延时摄影",
+      "menu_path": [
+        "指挥中心",
+        "视频管理",
+        "延时摄影"
+      ],
+      "menu_id": "2038443124904165380",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "无人机",
+      "menu_path": [
+        "指挥中心",
+        "视频管理",
+        "无人机"
+      ],
+      "menu_id": "2038443124904165421",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "考勤分析",
+      "menu_path": [
+        "指挥中心",
+        "劳务管理",
+        "考勤分析"
+      ],
+      "menu_id": "2038443124904165382",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "安全教育",
+      "menu_path": [
+        "指挥中心",
+        "劳务管理",
+        "安全教育"
+      ],
+      "menu_id": "2038443124904165408",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "用工分析",
+      "menu_path": [
+        "指挥中心",
+        "劳务管理",
+        "用工分析"
+      ],
+      "menu_id": "2047232812435636224",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "智能广播",
+      "menu_path": [
+        "指挥中心",
+        "智能广播"
+      ],
+      "menu_id": "2038443124904165383",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "物料验收",
+      "menu_path": [
+        "指挥中心",
+        "物料验收"
+      ],
+      "menu_id": "2038443124904165384",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "塔机监测",
+      "menu_path": [
+        "指挥中心",
+        "塔机监测",
+        "塔机监测"
+      ],
+      "menu_id": "2038443124904165386",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "塔群监测",
+      "menu_path": [
+        "指挥中心",
+        "塔机监测",
+        "塔群监测"
+      ],
+      "menu_id": "2038443124904165387",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "塔机安拆",
+      "menu_path": [
+        "指挥中心",
+        "塔机监测",
+        "塔机安拆"
+      ],
+      "menu_id": "2038443124904165424",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "环境监测",
+      "menu_path": [
+        "指挥中心",
+        "环境监测"
+      ],
+      "menu_id": "2038443124904165388",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "基坑监测",
+      "menu_path": [
+        "指挥中心",
+        "基坑监测"
+      ],
+      "menu_id": "2038443124904165389",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "高边坡监测",
+      "menu_path": [
+        "指挥中心",
+        "高边坡监测"
+      ],
+      "menu_id": "2038443124904165390",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "高支模监测",
+      "menu_path": [
+        "指挥中心",
+        "高支模监测"
+      ],
+      "menu_id": "2038443124904165391",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "临边防护",
+      "menu_path": [
+        "指挥中心",
+        "临边防护"
+      ],
+      "menu_id": "2038443124904165392",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "水质监测",
+      "menu_path": [
+        "指挥中心",
+        "水质监测"
+      ],
+      "menu_id": "2038443124904165393",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "气体监测",
+      "menu_path": [
+        "指挥中心",
+        "气体监测"
+      ],
+      "menu_id": "2038443124904165394",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "大体积混凝土",
+      "menu_path": [
+        "指挥中心",
+        "大体积混凝土"
+      ],
+      "menu_id": "2038443124904165395",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "人员定位",
+      "menu_path": [
+        "指挥中心",
+        "智能定位",
+        "人员定位"
+      ],
+      "menu_id": "2038443124904165397",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "车辆定位",
+      "menu_path": [
+        "指挥中心",
+        "智能定位",
+        "车辆定位"
+      ],
+      "menu_id": "2038443124904165398",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "人车定位",
+      "menu_path": [
+        "指挥中心",
+        "智能定位",
+        "人车定位"
+      ],
+      "menu_id": "2038443124904165399",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "标养室监测",
+      "menu_path": [
+        "指挥中心",
+        "标养室监测"
+      ],
+      "menu_id": "2038443124904165400",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "智能水表",
+      "menu_path": [
+        "指挥中心",
+        "智能水表"
+      ],
+      "menu_id": "2038443124904165401",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "智能电表",
+      "menu_path": [
+        "指挥中心",
+        "智能电表"
+      ],
+      "menu_id": "2038443124904165402",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "停车管理",
+      "menu_path": [
+        "指挥中心",
+        "停车管理"
+      ],
+      "menu_id": "2038443124904165403",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "安全步距",
+      "menu_path": [
+        "指挥中心",
+        "隧洞管理",
+        "安全步距"
+      ],
+      "menu_id": "2038443124904165405",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "工序管理",
+      "menu_path": [
+        "指挥中心",
+        "隧洞管理",
+        "工序管理"
+      ],
+      "menu_id": "2038443124904165406",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "人车定位",
+      "menu_path": [
+        "指挥中心",
+        "隧洞管理",
+        "人车定位"
+      ],
+      "menu_id": "2038443124904165407",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "智慧党建",
+      "menu_path": [
+        "指挥中心",
+        "智慧党建"
+      ],
+      "menu_id": "2038443124904165419",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "车辆冲洗",
+      "menu_path": [
+        "指挥中心",
+        "车辆冲洗"
+      ],
+      "menu_id": "2042179324232073216",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "升降机监测",
+      "menu_path": [
+        "指挥中心",
+        "升降机监测"
+      ],
+      "menu_id": "2042179324232073217",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "架桥机",
+      "menu_path": [
+        "指挥中心",
+        "架桥机"
+      ],
+      "menu_id": "2042179324232073218",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "龙门吊",
+      "menu_path": [
+        "指挥中心",
+        "龙门吊"
+      ],
+      "menu_id": "2042179324232073219",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "项目管理",
+      "module_code": "project",
+      "menu": "摊铺碾压",
+      "menu_path": [
+        "指挥中心",
+        "摊铺碾压"
+      ],
+      "menu_id": "2042179324232073220",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "视频监控",
+      "menu_path": [
+        "指挥中心",
+        "视频管理",
+        "视频监控"
+      ],
+      "menu_id": "2037150787167059969",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "企业地图",
+      "menu_path": [
+        "指挥中心",
+        "视频管理",
+        "企业地图"
+      ],
+      "menu_id": "2037150787167059970",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "考勤分析",
+      "menu_path": [
+        "指挥中心",
+        "劳务管理",
+        "考勤分析"
+      ],
+      "menu_id": "2037150787167059973",
+      "reason": "menu url is empty"
+    },
+    {
+      "module": "企业管理",
+      "module_code": "cmp",
+      "menu": "物料验收",
+      "menu_path": [
+        "指挥中心",
+        "物料验收"
+      ],
+      "menu_id": "2037150787167059972",
+      "reason": "menu url is empty"
+    }
+  ]
+}

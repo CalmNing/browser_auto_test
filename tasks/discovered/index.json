@@ -1,0 +1,98 @@
+[
+  {
+    "file": "001_首页.yaml",
+    "label": "首页",
+    "url": "https://lubantest.sg.luban.cn/#/home/workbench/workbench/index",
+    "title": "鲁班数字工程管理平台",
+    "buttons": [],
+    "filters": []
+  },
+  {
+    "file": "002_项目设置.yaml",
+    "label": "项目设置",
+    "url": "https://lubantest.sg.luban.cn/#/home/builder/basic-data-web/configuration/wbsTemplate",
+    "title": "鲁班数字工程管理平台",
+    "buttons": [],
+    "filters": []
+  },
+  {
+    "file": "003_企业设置.yaml",
+    "label": "企业设置",
+    "url": "https://lubantest.sg.luban.cn/#/home/cmp/bim-web/main/fbxManager",
+    "title": "鲁班数字工程管理平台",
+    "buttons": [],
+    "filters": []
+  },
+  {
+    "file": "004_组织结构.yaml",
+    "label": "组织结构",
+    "url": "https://lubantest.sg.luban.cn/#/home/center/builder/companyprofile",
+    "title": "鲁班数字工程管理平台",
+    "buttons": [],
+    "filters": []
+  },
+  {
+    "file": "005_供应商管理.yaml",
+    "label": "供应商管理",
+    "url": "https://lubantest.sg.luban.cn/#/home/center/builder/supplierManagement",
+    "title": "鲁班数字工程管理平台",
+    "buttons": [],
+    "filters": []
+  },
+  {
+    "file": "006_组织结构-2.yaml",
+    "label": "组织结构",
+    "url": "https://lubantest.sg.luban.cn/#/home/center/builder/projectManagement",
+    "title": "鲁班数字工程管理平台",
+    "buttons": [],
+    "filters": []
+  },
+  {
+    "file": "007_角色管理.yaml",
+    "label": "角色管理",
+    "url": "https://lubantest.sg.luban.cn/#/home/center/builder/role",
+    "title": "鲁班数字工程管理平台",
+    "buttons": [],
+    "filters": []
+  },
+  {
+    "file": "008_从业人员.yaml",
+    "label": "从业人员",
+    "url": "https://lubantest.sg.luban.cn/#/home/center/builder/personnel",
+    "title": "鲁班数字工程管理平台",
+    "buttons": [],
+    "filters": []
+  },
+  {
+    "file": "009_流程模板.yaml",
+    "label": "流程模板",
+    "url": "https://lubantest.sg.luban.cn/#/home/center/builder/flow-template",
+    "title": "鲁班数字工程管理平台",
+    "buttons": [],
+    "filters": []
+  },
+  {
+    "file": "010_数据字典.yaml",
+    "label": "数据字典",
+    "url": "https://lubantest.sg.luban.cn/#/home/center/builder/data-dictionary",
+    "title": "鲁班数字工程管理平台",
+    "buttons": [],
+    "filters": []
+  },
+  {
+    "file": "011_应用配置.yaml",
+    "label": "应用配置",
+    "url": "https://lubantest.sg.luban.cn/#/home/center/builder-setting-web/main/baseSettings/entCalendarTemplate",
+    "title": "鲁班数字工程管理平台",
+    "buttons": [],
+    "filters": []
+  },
+  {
+    "file": "012_系统配置.yaml",
+    "label": "系统配置",
+    "url": "https://lubantest.sg.luban.cn/#/home/center/basic-data-web/configuration/interface",
+    "title": "鲁班数字工程管理平台",
+    "buttons": [],
+    "filters": []
+  }
+]

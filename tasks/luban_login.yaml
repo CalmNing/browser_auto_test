@@ -1,0 +1,36 @@
+# 示例任务：登录 Luban 测试环境
+# 用 ${ENV} 引用环境变量，{var} 占位符在 task 中替换
+
+url: https://lubantest.sg.luban.cn
+allow_domains:
+  - lubantest.sg.luban.cn
+
+max_steps: 60
+headed: false
+navigation_timeout_ms: 90000
+
+# 复用登录态，避免重复登录（首次运行后会写入此文件）
+storage_state: state/luban.json
+
+# 调试追踪输出目录（每次运行追加时间戳子目录）
+trace_dir: traces
+
+variables:
+  username: ${LUBAN_USERNAME}
+  password: ${LUBAN_PASSWORD}
+  enterprise: anning
+
+task: |
+  步骤1：用用户名 {username} 和密码 {password} 登录。
+  步骤2：登录后，会出现企业选择对话框（"切换企业"），并有一个下拉菜单。
+    - 点击下拉触发器。
+    - 调用 wait(seconds=1) 等待选项渲染。
+    - 调用 list_overlay 确认选项已经出现。
+    - 直接选择下拉框的第一个选项：调用 pick_overlay 并设置 index=0。
+    - 不要在搜索框中输入任何字符（这个搜索按企业名过滤，会变成"暂无数据"）。
+  步骤3：企业选定后，如果出现按钮就确认/继续，然后等主工作台/仪表盘出现。
+  步骤4：打开地址栏，输入：{url}/#/home/builder/labor-web/main/kanban
+  步骤5：点击"人员信息"。
+  步骤6：点击"花名册管理"。
+  步骤7：然后将页面所有按钮都单击一遍
+
